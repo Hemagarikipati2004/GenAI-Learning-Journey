@@ -1,0 +1,51 @@
+# Day 2 – NLP and Text Cleaning
+
+## Overview
+
+Day 2 of my Generative AI training focused on Natural Language Processing (NLP) and Text Cleaning techniques.
+
+## 1. Natural Language Processing (NLP)
+
+NLP is a branch of Artificial Intelligence that enables computers to understand, process, and work with human language.
+
+### Topics Covered
+- Introduction to NLP
+- Text Preprocessing
+- Stemming
+- Lemmatization
+
+### Applications of NLP
+- Chatbots
+- Sentiment Analysis
+- Language Translation
+- Text Classification
+- Virtual Assistants
+
+## 2. Text Cleaning
+
+Text Cleaning is the process of removing unwanted or unnecessary information from raw text data.
+
+### Topics Covered
+- Removing URLs
+- Removing HTML Tags
+- Removing Duplicate Sentences
+- Regular Expressions (re)
+- Other text-cleaning modules covered during class
+
+## Technologies Used
+- Python
+- Jupyter Notebook
+- Regular Expressions
+
+## Learning Outcomes
+- Understood the basics of NLP.
+- Learned the importance of text preprocessing.
+- Understood Stemming and Lemmatization.
+- Practiced cleaning raw text data using Python.
+
+## Practical Work
+Implemented text-cleaning techniques using Python and Jupyter Notebook.
+
+---
+
+**Day 2 | Generative AI Training | Continuous Learning**
